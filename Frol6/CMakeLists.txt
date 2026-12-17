@@ -38,9 +38,9 @@ FetchContent_MakeAvailable(imgui_sfml)
 
 add_executable(SerFrol
     src/Source.cpp
-    src/NPC.cpp
+    "src/Characters/NPC.cpp"
     src/Player.cpp
-    src/CharacterFactory.cpp
+    "src/Characters/CharacterFactory.cpp"
     src/Warrior.cpp
     src/Wizard.cpp
     src/Paladin.cpp

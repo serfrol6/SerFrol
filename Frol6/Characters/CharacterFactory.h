@@ -1,4 +1,5 @@
 #pragma once
+
 #include "PlayerClass.h"
 #include "NPC.h"
 #include <memory>

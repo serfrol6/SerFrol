@@ -1,4 +1,5 @@
 #pragma once
+
 #include "NPC.h"
 #include "Spell.h"
 #include <vector>
