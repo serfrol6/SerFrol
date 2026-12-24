@@ -1,0 +1,14 @@
+{
+  "OutputFoldersPerTargetSystem": {
+    "Local Machine": [
+      "Frol6\\out\\build\\x64-debug",
+      "Frol6\\out\\install\\x64-debug",
+      "Frol6\\out\\build\\x64-release",
+      "Frol6\\out\\install\\x64-release",
+      "Frol6\\out\\build\\x86-debug",
+      "Frol6\\out\\install\\x86-debug",
+      "Frol6\\out\\build\\x86-release",
+      "Frol6\\out\\install\\x86-release"
+    ]
+  }
+}
