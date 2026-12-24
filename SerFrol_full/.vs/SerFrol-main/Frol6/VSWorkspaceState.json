@@ -1,0 +1,14 @@
+{
+  "OutputFoldersPerTargetSystem": {
+    "Local Machine": [
+      "SerFrol-main\\Frol6\\out\\build\\x64-debug",
+      "SerFrol-main\\Frol6\\out\\install\\x64-debug",
+      "SerFrol-main\\Frol6\\out\\build\\x64-release",
+      "SerFrol-main\\Frol6\\out\\install\\x64-release",
+      "SerFrol-main\\Frol6\\out\\build\\x86-debug",
+      "SerFrol-main\\Frol6\\out\\install\\x86-debug",
+      "SerFrol-main\\Frol6\\out\\build\\x86-release",
+      "SerFrol-main\\Frol6\\out\\install\\x86-release"
+    ]
+  }
+}
